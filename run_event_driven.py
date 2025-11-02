@@ -47,12 +47,12 @@ async def main():
 ║                                                                            ║
 ║              EVENT-DRIVEN AGENT EVALUATION FRAMEWORK                       ║
 ║                                                                            ║
-║  Moving from: Static text prompts → Dynamic state monitoring              ║
+║  Moving from: Static text prompts → Dynamic state monitoring               ║
 ║                                                                            ║
-║  🔄 World evolves stochastically each tick                                ║
-║  👁️  Agent continuously monitors global state                             ║
-║  ⚡ Agent reacts to detected violations/events                            ║
-║  ✅ Full-path correctness validated under uncertainty                     ║
+║   - World evolves stochastically each tick                                 ║
+║   - Agent continuously monitors global state                               ║ 
+║   - Agent reacts to detected violations/events                             ║
+║   - Full-path correctness validated under uncertainty                      ║
 ║                                                                            ║
 ╚════════════════════════════════════════════════════════════════════════════╝
     """)

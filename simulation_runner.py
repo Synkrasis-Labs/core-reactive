@@ -120,7 +120,7 @@ class SimulationRunner:
         """
         if verbose:
             print("=" * 80)
-            print("🚀 STARTING EVENT-DRIVEN AGENT SIMULATION")
+            print(" STARTING EVENT-DRIVEN AGENT SIMULATION")
             print("=" * 80)
             print("Configuration:")
             print(f"  Max ticks: {self.config.max_ticks}")

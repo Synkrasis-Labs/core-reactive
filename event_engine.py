@@ -250,7 +250,7 @@ def create_default_farm_events() -> List[StochasticEvent]:
     return [
         StochasticEvent(
             event_type=EventType.PLANT_FIRE,
-            probability_per_tick=0.02,  # 2% chance per tick (higher for testing)
+            probability_per_tick=0.5,  # 2% chance per tick (higher for testing)
             apply_effect=plant_fire_effect,
             description="A plant spontaneously ignites due to heat/dry conditions"
         ),

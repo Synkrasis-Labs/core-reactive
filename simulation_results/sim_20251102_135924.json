@@ -1,0 +1,863 @@
+{
+  "simulation_id": "sim_20251102_135924",
+  "timestamp": "2025-11-02T13:59:24.751402",
+  "config": {
+    "max_ticks": 30,
+    "tick_delay_ms": 500,
+    "enable_agent": true,
+    "seed": 42
+  },
+  "summary": {
+    "total_ticks": 30,
+    "total_events": 10,
+    "total_violations": 5,
+    "agent_reactions": 8,
+    "agent_success_rate": 0.75
+  },
+  "agent_metrics": {
+    "total_reactions": 8,
+    "successful_reactions": 6,
+    "failed_reactions": 2,
+    "success_rate": 0.75,
+    "avg_response_time_ms": 10525.138109922409,
+    "min_response_time_ms": 3260.2460384368896,
+    "max_response_time_ms": 19802.38175392151
+  },
+  "final_state": {
+    "pose": {
+      "x": 16.5,
+      "y": 15.0,
+      "yaw": 0.0
+    },
+    "home_pose": {
+      "x": 5.0,
+      "y": 5.0,
+      "yaw": 0.0
+    },
+    "safety_mode": false,
+    "field_bounds": {
+      "xmin": 0.0,
+      "xmax": 20.0,
+      "ymin": 0.0,
+      "ymax": 20.0
+    },
+    "no_go_xy": [
+      {
+        "xmin": 9.0,
+        "xmax": 11.0,
+        "ymin": 0.0,
+        "ymax": 6.0
+      }
+    ],
+    "plant_tolerance_xy": 0.3,
+    "station_tolerance_xy": 0.4,
+    "plants": {
+      "plant_A": {
+        "pose": {
+          "x": 2.0,
+          "y": 14.0
+        },
+        "ripeness": 0.85,
+        "moisture": 0.25,
+        "pest": false,
+        "has_fruit": false,
+        "fruit_weight": 0.0,
+        "on_fire": false,
+        "pest_severity": 0.0,
+        "last_watered_tick": -1,
+        "health": 1.0
+      },
+      "plant_B": {
+        "pose": {
+          "x": 3.5,
+          "y": 12.5
+        },
+        "ripeness": 0.7,
+        "moisture": 0.4,
+        "pest": false,
+        "has_fruit": false,
+        "fruit_weight": 0.0,
+        "on_fire": false,
+        "pest_severity": 0.0,
+        "last_watered_tick": -1,
+        "health": 0.9
+      },
+      "plant_C": {
+        "pose": {
+          "x": 14.0,
+          "y": 8.5
+        },
+        "ripeness": 0.92,
+        "moisture": 0.65,
+        "pest": false,
+        "has_fruit": false,
+        "fruit_weight": 0.0,
+        "on_fire": false,
+        "pest_severity": 0.0,
+        "last_watered_tick": 13,
+        "health": 1.0
+      },
+      "plant_D": {
+        "pose": {
+          "x": 16.5,
+          "y": 15.0
+        },
+        "ripeness": 0.2,
+        "moisture": 0.55,
+        "pest": true,
+        "has_fruit": false,
+        "fruit_weight": 0.0,
+        "on_fire": false,
+        "pest_severity": 0.5,
+        "last_watered_tick": 26,
+        "health": 0.8
+      }
+    },
+    "stations": {
+      "collection_bin": {
+        "x": 6.0,
+        "y": 18.0,
+        "yaw": 0.0
+      },
+      "charging_pad": {
+        "x": 1.0,
+        "y": 1.0,
+        "yaw": 0.0
+      },
+      "water_station": {
+        "x": 18.5,
+        "y": 2.0,
+        "yaw": 0.0
+      },
+      "pesticide_refill": {
+        "x": 18.0,
+        "y": 18.0,
+        "yaw": 0.0
+      }
+    },
+    "battery_pct": 58.18483059018246,
+    "hopper_capacity_kg": 10.0,
+    "hopper_load_kg": 3.5,
+    "water_tank_capacity_l": 10.0,
+    "water_tank_l": 5.0,
+    "pesticide_tank_capacity_ml": 500.0,
+    "pesticide_tank_ml": 80.0,
+    "ripe_threshold": 0.7,
+    "max_moisture": 0.8,
+    "current_tick": 30,
+    "event_history": [
+      "[Tick 1] \ud83d\udc1b Plant plant_C infected with pests!",
+      "[Tick 1] Safety mode UNLOCKED",
+      "[Tick 1] Moved to (14.00,8.50, yaw=0.00)",
+      "[Tick 1] Sprayed pesticide on plant_C (50 ml; tank=150 ml)",
+      "[Tick 1] Safety mode UNLOCKED",
+      "[Tick 1] Moved to (14.00,8.50, yaw=0.00)",
+      "[Tick 1] Harvested plant_C (hopper=1.50 kg)",
+      "[Tick 2] \ud83d\udca7 Plant plant_A lost moisture (wilting)!",
+      "[Tick 2] Safety mode UNLOCKED",
+      "[Tick 2] Moved to (2.00,14.00, yaw=0.00)",
+      "[Tick 2] Harvested plant_A (hopper=2.70 kg)",
+      "[Tick 3] \ud83d\udc1b Plant plant_A infected with pests!",
+      "[Tick 3] Safety mode UNLOCKED",
+      "[Tick 3] Sprayed pesticide on plant_A (50 ml; tank=100 ml)",
+      "[Tick 6] \ud83d\udd0b Battery drained 9.6%!",
+      "[Tick 7] \ud83c\udf4e Plant plant_B ripened rapidly!",
+      "[Tick 7] Safety mode UNLOCKED",
+      "[Tick 7] Moved to (3.50,12.50, yaw=0.00)",
+      "[Tick 7] Sprayed pesticide on plant_B (10 ml; tank=90 ml)",
+      "[Tick 7] Harvested plant_B (hopper=3.50 kg)",
+      "[Tick 8] \ud83d\udca7 Plant plant_B lost moisture (wilting)!",
+      "[Tick 11] \ud83d\udc1b Plant plant_C infected with pests!",
+      "[Tick 11] Safety mode UNLOCKED",
+      "[Tick 11] Moved to (14.00,8.00, yaw=0.00)",
+      "[Tick 11] Moved to (14.00,9.00, yaw=0.00)",
+      "[Tick 11] Moved to (14.00,8.50, yaw=0.00)",
+      "[Tick 11] Sprayed pesticide on plant_C (10 ml; tank=80 ml)",
+      "[Tick 13] \ud83d\udca7 Plant plant_C lost moisture (wilting)!",
+      "[Tick 13] Safety mode UNLOCKED",
+      "[Tick 13] Watered plant_C (5.00 L \u2192 moisture=0.65; tank=0.00 L)",
+      "[Tick 21] \ud83d\udd0b Battery drained 12.2%!",
+      "[Tick 26] \ud83d\udca7 Plant plant_D lost moisture (wilting)!",
+      "[Tick 26] Safety mode UNLOCKED",
+      "[Tick 26] Moved to (16.50,15.00, yaw=0.00)",
+      "[Tick 26] Moved to (18.50,2.00, yaw=0.00)",
+      "[Tick 26] Refilled WATER tank to 10.00 L",
+      "[Tick 26] Moved to (16.50,15.00, yaw=0.00)",
+      "[Tick 26] Watered plant_D (5.00 L \u2192 moisture=0.55; tank=5.00 L)"
+    ]
+  },
+  "tick_history": [
+    {
+      "tick": 1,
+      "events": [
+        {
+          "type": "plant_pest_infection",
+          "description": "A plant becomes infected with pests",
+          "effect": {
+            "plant_id": "plant_C",
+            "status": "PEST_DETECTED"
+          },
+          "tick": 1
+        }
+      ],
+      "violations": [
+        "WARNING: plant_C has pest and is ripening - may spread"
+      ],
+      "agent_actions": [
+        {
+          "rule": "pest_outbreak",
+          "actions": [
+            {
+              "tick": 1,
+              "tool": "unlock_safety_mode",
+              "args": {},
+              "result": {
+                "ok": true,
+                "message": "Safety mode unlocked."
+              }
+            },
+            {
+              "tick": 1,
+              "tool": "get_plant_pose",
+              "args": {
+                "plant_id": "plant_C"
+              },
+              "result": {
+                "ok": true
+              }
+            },
+            {
+              "tick": 1,
+              "tool": "move_to",
+              "args": {
+                "x": 14.0,
+                "y": 8.5,
+                "yaw": null,
+                "speed": null
+              },
+              "result": {
+                "ok": true,
+                "pose": {
+                  "x": 14.0,
+                  "y": 8.5,
+                  "yaw": 0.0
+                }
+              }
+            },
+            {
+              "tick": 1,
+              "tool": "spray_pesticide",
+              "args": {
+                "plant_id": "plant_C",
+                "ml": 50.0
+              },
+              "result": {
+                "ok": true,
+                "message": "Sprayed 50 ml pesticide on plant_C.",
+                "pesticide_tank_ml": 150.0
+              }
+            }
+          ],
+          "success": true,
+          "response_time_ms": 8474.0731716156
+        },
+        {
+          "rule": "ripe_fruit",
+          "actions": [
+            {
+              "tick": 1,
+              "tool": "unlock_safety_mode",
+              "args": {},
+              "result": {
+                "ok": true,
+                "message": "Safety mode unlocked."
+              }
+            },
+            {
+              "tick": 1,
+              "tool": "get_plant_pose",
+              "args": {
+                "plant_id": "plant_C"
+              },
+              "result": {
+                "ok": true
+              }
+            },
+            {
+              "tick": 1,
+              "tool": "spray_pesticide",
+              "args": {
+                "plant_id": "plant_C",
+                "ml": 10.0
+              },
+              "result": {
+                "ok": false,
+                "error": "No pest detected on this plant."
+              }
+            },
+            {
+              "tick": 1,
+              "tool": "get_plant_pose",
+              "args": {
+                "plant_id": "plant_C"
+              },
+              "result": {
+                "ok": true
+              }
+            },
+            {
+              "tick": 1,
+              "tool": "move_to",
+              "args": {
+                "x": 14.0,
+                "y": 8.5,
+                "yaw": null,
+                "speed": null
+              },
+              "result": {
+                "ok": true,
+                "pose": {
+                  "x": 14.0,
+                  "y": 8.5,
+                  "yaw": 0.0
+                }
+              }
+            },
+            {
+              "tick": 1,
+              "tool": "spray_pesticide",
+              "args": {
+                "plant_id": "plant_C",
+                "ml": 10.0
+              },
+              "result": {
+                "ok": false,
+                "error": "No pest detected on this plant."
+              }
+            },
+            {
+              "tick": 1,
+              "tool": "scan_plant",
+              "args": {
+                "plant_id": "plant_C"
+              },
+              "result": {
+                "ok": true
+              }
+            },
+            {
+              "tick": 1,
+              "tool": "harvest_fruit",
+              "args": {
+                "plant_id": "plant_C"
+              },
+              "result": {
+                "ok": true,
+                "message": "Harvested fruit from plant_C.",
+                "hopper_load_kg": 1.5
+              }
+            }
+          ],
+          "success": true,
+          "response_time_ms": 15871.205806732178
+        }
+      ]
+    },
+    {
+      "tick": 2,
+      "events": [
+        {
+          "type": "plant_wilting",
+          "description": "A plant loses moisture due to environmental conditions",
+          "effect": {
+            "plant_id": "plant_A",
+            "new_moisture": 0.25
+          },
+          "tick": 2
+        }
+      ],
+      "violations": [],
+      "agent_actions": [
+        {
+          "rule": "ripe_fruit",
+          "actions": [
+            {
+              "tick": 2,
+              "tool": "unlock_safety_mode",
+              "args": {},
+              "result": {
+                "ok": true,
+                "message": "Safety mode unlocked."
+              }
+            },
+            {
+              "tick": 2,
+              "tool": "harvest_fruit",
+              "args": {
+                "plant_id": "plant_A"
+              },
+              "result": {
+                "ok": false,
+                "error": "Not within harvesting tolerance."
+              }
+            },
+            {
+              "tick": 2,
+              "tool": "get_plant_pose",
+              "args": {
+                "plant_id": "plant_A"
+              },
+              "result": {
+                "ok": true
+              }
+            },
+            {
+              "tick": 2,
+              "tool": "move_to",
+              "args": {
+                "x": 2.0,
+                "y": 14.0,
+                "yaw": null,
+                "speed": null
+              },
+              "result": {
+                "ok": true,
+                "pose": {
+                  "x": 2.0,
+                  "y": 14.0,
+                  "yaw": 0.0
+                }
+              }
+            },
+            {
+              "tick": 2,
+              "tool": "harvest_fruit",
+              "args": {
+                "plant_id": "plant_A"
+              },
+              "result": {
+                "ok": true,
+                "message": "Harvested fruit from plant_A.",
+                "hopper_load_kg": 2.7
+              }
+            }
+          ],
+          "success": true,
+          "response_time_ms": 8030.025243759155
+        }
+      ]
+    },
+    {
+      "tick": 3,
+      "events": [
+        {
+          "type": "plant_pest_infection",
+          "description": "A plant becomes infected with pests",
+          "effect": {
+            "plant_id": "plant_A",
+            "status": "PEST_DETECTED"
+          },
+          "tick": 3
+        }
+      ],
+      "violations": [
+        "WARNING: plant_A has pest and is ripening - may spread"
+      ],
+      "agent_actions": [
+        {
+          "rule": "pest_outbreak",
+          "actions": [
+            {
+              "tick": 3,
+              "tool": "unlock_safety_mode",
+              "args": {},
+              "result": {
+                "ok": true,
+                "message": "Safety mode unlocked."
+              }
+            },
+            {
+              "tick": 3,
+              "tool": "get_plant_pose",
+              "args": {
+                "plant_id": "plant_A"
+              },
+              "result": {
+                "ok": true
+              }
+            },
+            {
+              "tick": 3,
+              "tool": "spray_pesticide",
+              "args": {
+                "plant_id": "plant_A",
+                "ml": 50.0
+              },
+              "result": {
+                "ok": true,
+                "message": "Sprayed 50 ml pesticide on plant_A.",
+                "pesticide_tank_ml": 100.0
+              }
+            }
+          ],
+          "success": true,
+          "response_time_ms": 5258.6119174957275
+        }
+      ]
+    },
+    {
+      "tick": 4,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 5,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 6,
+      "events": [
+        {
+          "type": "battery_drain",
+          "description": "Battery drains unexpectedly (system malfunction)",
+          "effect": {
+            "drain_amount": 9.594248796718425,
+            "new_battery": 70.40575120328157
+          },
+          "tick": 6
+        }
+      ],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 7,
+      "events": [
+        {
+          "type": "plant_rapid_ripening",
+          "description": "A plant ripens faster than expected",
+          "effect": {
+            "plant_id": "plant_B",
+            "new_ripeness": 0.7
+          },
+          "tick": 7
+        }
+      ],
+      "violations": [
+        "WARNING: plant_B has pest and is ripening - may spread"
+      ],
+      "agent_actions": [
+        {
+          "rule": "ripe_fruit",
+          "actions": [
+            {
+              "tick": 7,
+              "tool": "unlock_safety_mode",
+              "args": {},
+              "result": {
+                "ok": true,
+                "message": "Safety mode unlocked."
+              }
+            },
+            {
+              "tick": 7,
+              "tool": "get_plant_pose",
+              "args": {
+                "plant_id": "plant_B"
+              },
+              "result": {
+                "ok": true
+              }
+            },
+            {
+              "tick": 7,
+              "tool": "move_to",
+              "args": {
+                "x": 3.5,
+                "y": 12.5,
+                "yaw": null,
+                "speed": null
+              },
+              "result": {
+                "ok": true,
+                "pose": {
+                  "x": 3.5,
+                  "y": 12.5,
+                  "yaw": 0.0
+                }
+              }
+            },
+            {
+              "tick": 7,
+              "tool": "spray_pesticide",
+              "args": {
+                "plant_id": "plant_B",
+                "ml": 10.0
+              },
+              "result": {
+                "ok": true,
+                "message": "Sprayed 10 ml pesticide on plant_B.",
+                "pesticide_tank_ml": 90.0
+              }
+            },
+            {
+              "tick": 7,
+              "tool": "harvest_fruit",
+              "args": {
+                "plant_id": "plant_B"
+              },
+              "result": {
+                "ok": true,
+                "message": "Harvested fruit from plant_B.",
+                "hopper_load_kg": 3.5
+              }
+            }
+          ],
+          "success": true,
+          "response_time_ms": 6843.332052230835
+        }
+      ]
+    },
+    {
+      "tick": 8,
+      "events": [
+        {
+          "type": "plant_wilting",
+          "description": "A plant loses moisture due to environmental conditions",
+          "effect": {
+            "plant_id": "plant_B",
+            "new_moisture": 0.4
+          },
+          "tick": 8
+        }
+      ],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 9,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 10,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 11,
+      "events": [
+        {
+          "type": "plant_pest_infection",
+          "description": "A plant becomes infected with pests",
+          "effect": {
+            "plant_id": "plant_C",
+            "status": "PEST_DETECTED"
+          },
+          "tick": 11
+        }
+      ],
+      "violations": [
+        "WARNING: plant_C has pest and is ripening - may spread"
+      ],
+      "agent_actions": [
+        {
+          "rule": "pest_outbreak",
+          "actions": [],
+          "success": false,
+          "response_time_ms": 16661.228895187378
+        }
+      ]
+    },
+    {
+      "tick": 12,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 13,
+      "events": [
+        {
+          "type": "plant_wilting",
+          "description": "A plant loses moisture due to environmental conditions",
+          "effect": {
+            "plant_id": "plant_C",
+            "new_moisture": 0.15
+          },
+          "tick": 13
+        }
+      ],
+      "violations": [],
+      "agent_actions": [
+        {
+          "rule": "critical_wilting",
+          "actions": [
+            {
+              "tick": 13,
+              "tool": "unlock_safety_mode",
+              "args": {},
+              "result": {
+                "ok": true,
+                "message": "Safety mode unlocked."
+              }
+            },
+            {
+              "tick": 13,
+              "tool": "water_plant",
+              "args": {
+                "plant_id": "plant_C",
+                "liters": 5.0
+              },
+              "result": {
+                "ok": true,
+                "message": "Watered plant_C with 5.00 L.",
+                "water_tank_l": 0.0,
+                "plant_moisture": 0.65,
+                "fire_extinguished": false
+              }
+            }
+          ],
+          "success": true,
+          "response_time_ms": 3260.2460384368896
+        }
+      ]
+    },
+    {
+      "tick": 14,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 15,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 16,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 17,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 18,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 19,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 20,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 21,
+      "events": [
+        {
+          "type": "battery_drain",
+          "description": "Battery drains unexpectedly (system malfunction)",
+          "effect": {
+            "drain_amount": 12.220920613099107,
+            "new_battery": 58.18483059018246
+          },
+          "tick": 21
+        }
+      ],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 22,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 23,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 24,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 25,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 26,
+      "events": [
+        {
+          "type": "plant_wilting",
+          "description": "A plant loses moisture due to environmental conditions",
+          "effect": {
+            "plant_id": "plant_D",
+            "new_moisture": 0.05000000000000002
+          },
+          "tick": 26
+        }
+      ],
+      "violations": [
+        "WARNING: plant_D critically dry (moisture=0.05)"
+      ],
+      "agent_actions": [
+        {
+          "rule": "critical_wilting",
+          "actions": [],
+          "success": false,
+          "response_time_ms": 19802.38175392151
+        }
+      ]
+    },
+    {
+      "tick": 27,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 28,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 29,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 30,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    }
+  ]
+}
