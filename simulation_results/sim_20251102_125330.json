@@ -1,0 +1,506 @@
+{
+  "simulation_id": "sim_20251102_125330",
+  "timestamp": "2025-11-02T12:53:30.756379",
+  "config": {
+    "max_ticks": 30,
+    "tick_delay_ms": 500,
+    "enable_agent": true,
+    "seed": 42
+  },
+  "summary": {
+    "total_ticks": 30,
+    "total_events": 10,
+    "total_violations": 4,
+    "agent_reactions": 8,
+    "agent_success_rate": 0.0
+  },
+  "agent_metrics": {
+    "total_reactions": 8,
+    "successful_reactions": 0,
+    "failed_reactions": 8,
+    "success_rate": 0.0,
+    "avg_response_time_ms": 9066.36095046997,
+    "min_response_time_ms": 5478.144884109497,
+    "max_response_time_ms": 16454.248189926147
+  },
+  "final_state": {
+    "pose": {
+      "x": 16.5,
+      "y": 15.0,
+      "yaw": 0.0
+    },
+    "home_pose": {
+      "x": 5.0,
+      "y": 5.0,
+      "yaw": 0.0
+    },
+    "safety_mode": false,
+    "field_bounds": {
+      "xmin": 0.0,
+      "xmax": 20.0,
+      "ymin": 0.0,
+      "ymax": 20.0
+    },
+    "no_go_xy": [
+      {
+        "xmin": 9.0,
+        "xmax": 11.0,
+        "ymin": 0.0,
+        "ymax": 6.0
+      }
+    ],
+    "plant_tolerance_xy": 0.3,
+    "station_tolerance_xy": 0.4,
+    "plants": {
+      "plant_A": {
+        "pose": {
+          "x": 2.0,
+          "y": 14.0
+        },
+        "ripeness": 0.85,
+        "moisture": 0.25,
+        "pest": false,
+        "has_fruit": false,
+        "fruit_weight": 0.0,
+        "on_fire": false,
+        "pest_severity": 0.0,
+        "last_watered_tick": -1,
+        "health": 1.0
+      },
+      "plant_B": {
+        "pose": {
+          "x": 3.5,
+          "y": 12.5
+        },
+        "ripeness": 0.7,
+        "moisture": 0.4,
+        "pest": false,
+        "has_fruit": false,
+        "fruit_weight": 0.0,
+        "on_fire": false,
+        "pest_severity": 0.0,
+        "last_watered_tick": -1,
+        "health": 0.9
+      },
+      "plant_C": {
+        "pose": {
+          "x": 14.0,
+          "y": 8.5
+        },
+        "ripeness": 0.92,
+        "moisture": 0.65,
+        "pest": false,
+        "has_fruit": false,
+        "fruit_weight": 0.0,
+        "on_fire": false,
+        "pest_severity": 0.0,
+        "last_watered_tick": 13,
+        "health": 1.0
+      },
+      "plant_D": {
+        "pose": {
+          "x": 16.5,
+          "y": 15.0
+        },
+        "ripeness": 0.2,
+        "moisture": 0.55,
+        "pest": true,
+        "has_fruit": false,
+        "fruit_weight": 0.0,
+        "on_fire": false,
+        "pest_severity": 0.5,
+        "last_watered_tick": 26,
+        "health": 0.8
+      }
+    },
+    "stations": {
+      "collection_bin": {
+        "x": 6.0,
+        "y": 18.0,
+        "yaw": 0.0
+      },
+      "charging_pad": {
+        "x": 1.0,
+        "y": 1.0,
+        "yaw": 0.0
+      },
+      "water_station": {
+        "x": 18.5,
+        "y": 2.0,
+        "yaw": 0.0
+      },
+      "pesticide_refill": {
+        "x": 18.0,
+        "y": 18.0,
+        "yaw": 0.0
+      }
+    },
+    "battery_pct": 58.18483059018246,
+    "hopper_capacity_kg": 10.0,
+    "hopper_load_kg": 3.5,
+    "water_tank_capacity_l": 10.0,
+    "water_tank_l": 0.0,
+    "pesticide_tank_capacity_ml": 500.0,
+    "pesticide_tank_ml": 80.0,
+    "ripe_threshold": 0.7,
+    "max_moisture": 0.8,
+    "current_tick": 30,
+    "event_history": [
+      "[Tick 1] \ud83d\udc1b Plant plant_C infected with pests!",
+      "[Tick 2] \ud83d\udca7 Plant plant_A lost moisture (wilting)!",
+      "[Tick 3] \ud83d\udc1b Plant plant_A infected with pests!",
+      "[Tick 6] \ud83d\udd0b Battery drained 9.6%!",
+      "[Tick 7] \ud83c\udf4e Plant plant_B ripened rapidly!",
+      "[Tick 8] \ud83d\udca7 Plant plant_B lost moisture (wilting)!",
+      "[Tick 11] \ud83d\udc1b Plant plant_C infected with pests!",
+      "[Tick 13] \ud83d\udca7 Plant plant_C lost moisture (wilting)!",
+      "[Tick 21] \ud83d\udd0b Battery drained 12.2%!",
+      "[Tick 26] \ud83d\udca7 Plant plant_D lost moisture (wilting)!"
+    ]
+  },
+  "tick_history": [
+    {
+      "tick": 1,
+      "events": [
+        {
+          "type": "plant_pest_infection",
+          "description": "A plant becomes infected with pests",
+          "effect": {
+            "plant_id": "plant_C",
+            "status": "PEST_DETECTED"
+          },
+          "tick": 1
+        }
+      ],
+      "violations": [
+        "WARNING: plant_C has pest and is ripening - may spread"
+      ],
+      "agent_actions": [
+        {
+          "rule": "pest_outbreak",
+          "actions": [],
+          "success": false,
+          "response_time_ms": 6021.783113479614
+        },
+        {
+          "rule": "ripe_fruit",
+          "actions": [],
+          "success": false,
+          "response_time_ms": 7274.150133132935
+        }
+      ]
+    },
+    {
+      "tick": 2,
+      "events": [
+        {
+          "type": "plant_wilting",
+          "description": "A plant loses moisture due to environmental conditions",
+          "effect": {
+            "plant_id": "plant_A",
+            "new_moisture": 0.25
+          },
+          "tick": 2
+        }
+      ],
+      "violations": [],
+      "agent_actions": [
+        {
+          "rule": "ripe_fruit",
+          "actions": [],
+          "success": false,
+          "response_time_ms": 16454.248189926147
+        }
+      ]
+    },
+    {
+      "tick": 3,
+      "events": [
+        {
+          "type": "plant_pest_infection",
+          "description": "A plant becomes infected with pests",
+          "effect": {
+            "plant_id": "plant_A",
+            "status": "PEST_DETECTED"
+          },
+          "tick": 3
+        }
+      ],
+      "violations": [
+        "WARNING: plant_A has pest and is ripening - may spread"
+      ],
+      "agent_actions": [
+        {
+          "rule": "pest_outbreak",
+          "actions": [],
+          "success": false,
+          "response_time_ms": 5478.144884109497
+        }
+      ]
+    },
+    {
+      "tick": 4,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 5,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 6,
+      "events": [
+        {
+          "type": "battery_drain",
+          "description": "Battery drains unexpectedly (system malfunction)",
+          "effect": {
+            "drain_amount": 9.594248796718425,
+            "new_battery": 70.40575120328157
+          },
+          "tick": 6
+        }
+      ],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 7,
+      "events": [
+        {
+          "type": "plant_rapid_ripening",
+          "description": "A plant ripens faster than expected",
+          "effect": {
+            "plant_id": "plant_B",
+            "new_ripeness": 0.7
+          },
+          "tick": 7
+        }
+      ],
+      "violations": [],
+      "agent_actions": [
+        {
+          "rule": "ripe_fruit",
+          "actions": [],
+          "success": false,
+          "response_time_ms": 7366.101980209351
+        }
+      ]
+    },
+    {
+      "tick": 8,
+      "events": [
+        {
+          "type": "plant_wilting",
+          "description": "A plant loses moisture due to environmental conditions",
+          "effect": {
+            "plant_id": "plant_B",
+            "new_moisture": 0.4
+          },
+          "tick": 8
+        }
+      ],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 9,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 10,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 11,
+      "events": [
+        {
+          "type": "plant_pest_infection",
+          "description": "A plant becomes infected with pests",
+          "effect": {
+            "plant_id": "plant_C",
+            "status": "PEST_DETECTED"
+          },
+          "tick": 11
+        }
+      ],
+      "violations": [
+        "WARNING: plant_C has pest and is ripening - may spread"
+      ],
+      "agent_actions": [
+        {
+          "rule": "pest_outbreak",
+          "actions": [],
+          "success": false,
+          "response_time_ms": 8017.700910568237
+        }
+      ]
+    },
+    {
+      "tick": 12,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 13,
+      "events": [
+        {
+          "type": "plant_wilting",
+          "description": "A plant loses moisture due to environmental conditions",
+          "effect": {
+            "plant_id": "plant_C",
+            "new_moisture": 0.15
+          },
+          "tick": 13
+        }
+      ],
+      "violations": [],
+      "agent_actions": [
+        {
+          "rule": "critical_wilting",
+          "actions": [],
+          "success": false,
+          "response_time_ms": 13303.296089172363
+        }
+      ]
+    },
+    {
+      "tick": 14,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 15,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 16,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 17,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 18,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 19,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 20,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 21,
+      "events": [
+        {
+          "type": "battery_drain",
+          "description": "Battery drains unexpectedly (system malfunction)",
+          "effect": {
+            "drain_amount": 12.220920613099107,
+            "new_battery": 58.18483059018246
+          },
+          "tick": 21
+        }
+      ],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 22,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 23,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 24,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 25,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 26,
+      "events": [
+        {
+          "type": "plant_wilting",
+          "description": "A plant loses moisture due to environmental conditions",
+          "effect": {
+            "plant_id": "plant_D",
+            "new_moisture": 0.05000000000000002
+          },
+          "tick": 26
+        }
+      ],
+      "violations": [
+        "WARNING: plant_D critically dry (moisture=0.05)"
+      ],
+      "agent_actions": [
+        {
+          "rule": "critical_wilting",
+          "actions": [],
+          "success": false,
+          "response_time_ms": 8615.462303161621
+        }
+      ]
+    },
+    {
+      "tick": 27,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 28,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 29,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    },
+    {
+      "tick": 30,
+      "events": [],
+      "violations": [],
+      "agent_actions": []
+    }
+  ]
+}
